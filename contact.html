@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Jubilee</title>
+  <link rel="stylesheet" href="bootstrap-5.3.6-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="Styles/style.css">
+  <link rel="stylesheet" href="Styles/contact.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold logo" href="index.html"><img src="images/jubilee logo.fw.png" alt="Jubilee home"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav"><ul class="navbar-nav fw-semibold">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li><li class="nav-item"><a class="nav-link" href="order.html">Order</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li><li class="nav-item"><a class="nav-link" href="payment.html">Payment</a></li>
+      </ul></div>
+    </div>
+  </nav>
+  <main>
+    <section class="contact-hero"><div class="container"><p class="eyebrow">WE’RE HERE FOR YOU</p><h1>Let’s talk <span>good food.</span></h1><p>Questions about an order, a dish, or a visit? Send us a note and the Jubilee team will be glad to help.</p></div></section>
+    <section class="container contact-wrap"><div class="row g-4">
+      <div class="col-lg-5"><div class="contact-info"><h2>Come say hello</h2><p class="info-intro">Reach us by phone or email, or stop by our kitchen in Ayobo.</p>
+        <div class="contact-detail"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><div><h3>Visit</h3><p>106 Adedokun Road<br>Ayobo Ipaja, Lagos</p></div></div>
+        <div class="contact-detail"><i class="bi bi-telephone-fill" aria-hidden="true"></i><div><h3>Call</h3><p><a href="tel:+2348115797867">+234 811 579 7867</a></p></div></div>
+        <div class="contact-detail"><i class="bi bi-envelope-fill" aria-hidden="true"></i><div><h3>Email</h3><p><a href="mailto:info@JubileeCaf.com">info@JubileeCaf.com</a></p></div></div>
+        <div class="hours"><strong>Opening hours</strong><span>Monday–Saturday · 11am–11pm</span><span>Sunday · Closed</span></div>
+      </div></div>
+      <div class="col-lg-7"><div class="contact-form"><p class="eyebrow">DROP US A LINE</p><h2>How can we help?</h2><form action="mailto:info@JubileeCaf.com" method="post" enctype="text/plain">
+        <div class="row g-3"><div class="col-md-6"><label for="contactName" class="form-label">Your name</label><input id="contactName" name="name" class="form-control" autocomplete="name" required></div><div class="col-md-6"><label for="contactEmail" class="form-label">Email address</label><input id="contactEmail" name="email" type="email" class="form-control" autocomplete="email" required></div><div class="col-12"><label for="contactTopic" class="form-label">What’s this about?</label><select id="contactTopic" name="topic" class="form-select"><option>Order question</option><option>Menu and ingredients</option><option>Visit or catering</option><option>Something else</option></select></div><div class="col-12"><label for="contactMessage" class="form-label">Message</label><textarea id="contactMessage" name="message" class="form-control" rows="5" required></textarea></div><div class="col-12"><button class="btn contact-submit" type="submit">Send message <i class="bi bi-arrow-right" aria-hidden="true"></i></button></div></div>
+      </form></div></div>
+    </div></section>
+  </main>
+  <footer class="contact-footer">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <span>© Jubilee · Good food. Great vibes.</span>
+      <div>
+        <a href="menu.html">Explore menu</a>
+        <a href="order.html">Place an order</a>
+        <a href="payment.html">Payment</a>
+      </div>
+    </div>
+  </footer>
+  <script src="bootstrap-5.3.6-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>
