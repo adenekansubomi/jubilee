@@ -1,32 +1,158 @@
-.contact-hero{
-    padding:76px 0 65px;
-    background:linear-gradient(120deg,#fff1df,#fff9ed 65%,#fff0d4);
-    border-bottom:1px solid #f6dfc4
+.contact-hero {
+    padding: 76px 0 65px;
+    background: linear-gradient(120deg,#fff1df,#fff9ed 65%,#fff0d4);
+    border-bottom: 1px solid #f6dfc4;
 }
-.contact-hero .container{
-    max-width:980px
+.contact-hero .container {
+    max-width: 980px;
 }
-.eyebrow{
-    font-size:.76rem;
-    letter-spacing:.17em;
-    font-weight:800;
-    color:#b66413;margin-bottom:12px
+.eyebrow {
+    font-size: .76rem;
+    letter-spacing: .17em;
+    font-weight: 800;
+    color: #b66413;
+    margin-bottom: 12px;
 }
-.contact-hero h1,.payment-heading h1{
-    font-size:clamp(2.5rem,6vw,4.4rem);
-    font-weight:800;letter-spacing:-.045em;color:#29231f;margin:0 0 14px
+.contact-hero h1,.payment-heading h1 {
+    font-size: clamp(2.5rem,6vw,4.4rem);
+    font-weight: 800;
+    letter-spacing: -.045em;
+    color: #29231f;
+    margin: 0 0 14px;
 }
-.contact-hero h1 span,.payment-heading h1 span{
-    color:#f08019
+.contact-hero h1 span,.payment-heading h1 span {
+    color: #f08019;
 }
-.contact-hero p:last-child{
-    max-width:650px;color:#665d55;
-    font-size:1.1rem;line-height:1.75;margin:0
+.contact-hero p:last-child {
+    max-width: 650px;
+    color: #665d55;
+    font-size: 1.1rem;
+    line-height: 1.75;
+    margin: 0;
 }
-.contact-wrap{
-    padding-top:54px;padding-bottom:72px
+.contact-wrap {
+    padding-top: 54px;
+    padding-bottom: 72px;
 }
-.contact-info,.contact-form{
-    height:100%;border-radius:20px;padding:clamp(24px,4vw,42px)
+.contact-info,.contact-form {
+    height: 100%;
+    border-radius: 20px;
+    padding: clamp(24px,4vw,42px);
 }
-.contact-info{background:#fff0dc;border:1px solid #f4dfc4}.contact-info h2,.contact-form h2{font-weight:750;color:#28221e;margin-bottom:10px}.info-intro{color:#71655c;margin:0 0 30px}.contact-detail{display:flex;gap:16px;margin:24px 0}.contact-detail>i{color:#e87912;font-size:1.25rem;width:24px;padding-top:2px}.contact-detail h3{font-size:1rem;font-weight:700;margin:0 0 4px;text-align:left}.contact-detail p{color:#554b43;margin:0;line-height:1.65}.contact-detail a{color:inherit;text-decoration:none}.contact-detail a:hover{color:#df7010}.hours{display:grid;gap:7px;margin-top:30px;padding-top:22px;border-top:1px solid #e9cfac;color:#68594c;font-size:.92rem}.hours strong{color:#29231f;margin-bottom:2px}.contact-form{background:white;border:1px solid #f0e8dd;box-shadow:0 18px 50px #713b1010}.contact-form h2{margin-bottom:26px}.contact-form .form-label{font-size:.91rem;font-weight:650;color:#423932}.contact-form .form-control,.contact-form .form-select{padding:12px 14px;border-color:#e7ddd1;border-radius:9px}.contact-form .form-control:focus,.contact-form .form-select:focus{border-color:#f08019;box-shadow:0 0 0 .2rem #f0801920}.contact-submit{background:#f08019;color:#20170f;font-weight:700;padding:12px 21px;border-radius:9px}.contact-submit:hover{background:#d96b0b;color:white}.contact-submit i{margin-left:10px}.contact-footer,.payment-footer{padding:22px 0;background:#fff2dd;color:#695849;font-size:.9rem}.contact-footer a,.payment-footer a{color:#9f4f0b;text-decoration:none;margin-left:20px}.contact-footer a:hover,.payment-footer a:hover{text-decoration:underline}@media(max-width:575px){.contact-hero{padding:55px 0 45px}.contact-wrap{padding-top:30px;padding-bottom:45px}.contact-footer a,.payment-footer a{margin:0 14px 0 0}}
+.contact-info {
+    background: #fff0dc;
+    border: 1px solid #f4dfc4;
+}
+.contact-info h2,.contact-form h2 {
+    font-weight: 750;
+    color: #28221e;
+    margin-bottom: 10px;
+}
+.info-intro {
+    color: #71655c;
+    margin: 0 0 30px;
+}
+.contact-detail {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0;
+}
+.contact-detail>i {
+    color: #e87912;
+    font-size: 1.25rem;
+    width: 24px;
+    padding-top: 2px;
+}
+.contact-detail h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 4px;
+    text-align: left;
+}
+.contact-detail p {
+    color: #554b43;
+    margin: 0;
+    line-height: 1.65;
+}
+.contact-detail a {
+    color: inherit;
+    text-decoration: none;
+}
+.contact-detail a:hover {
+    color: #df7010;
+}
+.hours {
+    display: grid;
+    gap: 7px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #e9cfac;
+    color: #68594c;
+    font-size: .92rem;
+}
+.hours strong {
+    color: #29231f;
+    margin-bottom: 2px;
+}
+.contact-form {
+    background: white;
+    border: 1px solid #f0e8dd;
+    box-shadow: 0 18px 50px #713b1010;
+}
+.contact-form h2 {
+    margin-bottom: 26px;
+}
+.contact-form .form-label {
+    font-size: .91rem;
+    font-weight: 650;
+    color: #423932;
+}
+.contact-form .form-control,.contact-form .form-select {
+    padding: 12px 14px;
+    border-color: #e7ddd1;
+    border-radius: 9px;
+}
+.contact-form .form-control:focus,.contact-form .form-select:focus {
+    border-color: #f08019;
+    box-shadow: 0 0 0 .2rem #f0801920;
+}
+.contact-submit {
+    background: #f08019;
+    color: #20170f;
+    font-weight: 700;
+    padding: 12px 21px;
+    border-radius: 9px;
+}
+.contact-submit:hover {
+    background: #d96b0b;
+    color: white;
+}
+.contact-submit i {
+    margin-left: 10px;
+}
+.contact-footer,.payment-footer {
+    padding: 22px 0;
+    background: #fff2dd;
+    color: #695849;
+    font-size: .9rem;
+}
+.contact-footer a,.payment-footer a {
+    color: #9f4f0b;
+    text-decoration: none;
+    margin-left: 20px;
+}
+.contact-footer a:hover,.payment-footer a:hover {
+    text-decoration: underline;
+}
+@media(max-width: 575px) {
+    .contact-hero {
+        padding: 55px 0 45px;
+    }
+    .contact-wrap {
+        padding-top: 30px;
+        padding-bottom: 45px;
+    }
+    .contact-footer a,.payment-footer a {
+        margin: 0 14px 0 0;
+    }
+}
